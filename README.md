@@ -57,4 +57,9 @@ android/app/build/outputs/apk/debug/app-debug.apk
 - 热点新闻：https://879825362.github.io/caigua-podcast/
 - 版本发布：https://github.com/879825362/caigua-audio-app/releases
 
+## 联系与反馈
+
+- 微信：`L13425612958`
+- 添加时请备注“菜瓜听书”
+
 这是一个个人持续维护的免费音频项目，节目、字幕和书籍资料由所有者维护的 GitHub 仓库提供。
