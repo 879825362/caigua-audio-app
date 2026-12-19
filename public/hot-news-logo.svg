@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" fill="#0b0b0b"/>
+
+  <g opacity="0.1" stroke="#ffffff" stroke-width="2">
+    <path d="M0 256h1024M0 512h1024M0 768h1024"/>
+    <path d="M256 0v1024M512 0v1024M768 0v1024"/>
+  </g>
+
+  <circle
+    cx="858"
+    cy="190"
+    r="176"
+    fill="none"
+    stroke="#ffffff"
+    stroke-opacity="0.28"
+    stroke-width="3"
+  />
+  <circle
+    cx="858"
+    cy="190"
+    r="126"
+    fill="none"
+    stroke="#ffffff"
+    stroke-opacity="0.09"
+    stroke-width="36"
+  />
+
+  <g
+    fill="#ffffff"
+    fill-opacity="0.58"
+    font-family="Helvetica Neue, Arial, sans-serif"
+    font-size="28"
+    font-weight="600"
+    letter-spacing="6"
+  >
+    <text x="104" y="126">NEWS / DAILY</text>
+    <text x="104" y="966">CAIGUA NEWS</text>
+  </g>
+
+  <g
+    fill="#ffffff"
+    font-family="Helvetica Neue, Arial, sans-serif"
+    font-size="244"
+    font-weight="900"
+    letter-spacing="-15"
+    text-anchor="end"
+  >
+    <text x="930" y="700">HOT</text>
+    <text x="930" y="918">NEWS</text>
+  </g>
+
+  <path
+    d="M620 452H930"
+    stroke="#ffffff"
+    stroke-opacity="0.38"
+    stroke-width="2"
+  />
+</svg>
