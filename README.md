@@ -24,6 +24,12 @@ https://github.com/879825362/caigua-audio-app/releases/latest
 
 APK 包名为 `cn.caigua.radio`，覆盖安装会保留本地播放记录。
 
+## 界面预览
+
+| 首页 | 播放列表 | 播放中心 |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/home.png" width="260" alt="菜瓜听书首页"> | <img src="docs/screenshots/playlist.png" width="260" alt="菜瓜听书播放列表"> | <img src="docs/screenshots/player.png" width="260" alt="菜瓜听书播放中心"> |
+
 ## 界面特点
 
 - 极简黑白视觉，白色背景与卡片圆角
